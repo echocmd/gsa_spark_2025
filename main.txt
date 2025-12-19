@@ -1,0 +1,94 @@
+SPARKterm
+                                         .:osydmmmmmmdyso:.           
+                                     :odmmmmmmmmmmmmmmmmmmdo:        
+                                  `odmmmmmmmmmdddddmmmmmmmmmmdo`     
+                                 +dmmmmmddhhyyyyyyyyyhhddmmmmmmd/    
+                               .hdmmddhyyyyyyyyyyyyyyyyyyhdmmmmmdy`  
+                              .dmmdhyyyyyyyyyyyyyyyyyyyyyyyhdmmmmmh. 
+                             `hmdhyyyyyyyyyyo+//:://+oyyyyyyydmmmmds`
+                             +mdyyyyyyyys/.            ./syyyhmmmmmd:
+                             ddyyyyyyys:                  :syymmmmmds
+                             mhyyyyyyo                     `ohmmmmmdy
+                             dyyyyyyhy`                    `ymmmmmmhy
+                             dyyyyyydmh/                  /hmmmmmmdys
+                             /yyyyyyhmmmho-            -ohmmmmmmmdyy:
+                             `syyyyyydmmmmmmyo+////+oymmmmmmmmmdhyys`
+                              .syyyyyydmmmmmmmmmmmmmmmmmmmmmmdhyyys. 
+                               `oyyyyyyyddmmmmmmmmmmmmmmmddhhyyyyo`  
+                                 /syyyyyyyyhddddddddddhhhyyyyyys/    
+                                  `/syyyyyyyyyyyyyyyyyyyyyyyys/`     
+                                     -+syyyyyyyyyyyyyyyyyys+-        
+                                        .-++oyyyyyyyso+/-.             
+                            
+     .d8888b.   .d8888b.        d8888       .d8888b.  8888888b.     d8888 8888888b.  888    d8P  
+    d88P  Y88b d88P  Y88b      d88888      d88P  Y88b 888   Y88b   d88888 888   Y88b 888   d8P   
+    888    888 Y88b.          d88P888      Y88b.      888    888  d88P888 888    888 888  d8P    
+    888         "Y888b.      d88P 888       "Y888b.   888   d88P d88P 888 888   d88P 888d88K     
+    888  88888     "Y88b.   d88P  888          "Y88b. 8888888P" d88P  888 8888888P"  8888888b    
+    888    888       "888  d88P   888            "888 888      d88P   888 888 T88b   888  Y88b   
+    Y88b  d88P Y88b  d88P d8888888888      Y88b  d88P 888     d8888888888 888  T88b  888   Y88b  
+     "Y8888P88  "Y8888P" d88P     888       "Y8888P"  888    d88P     888 888   T88b 888    Y88b 
+     
+   ==============================================================================================
+                                         Welcome to SPARK!
+                                         OS version 3.21.9
+   ==============================================================================================
+   "I can understand how the limited perspective of an unartificial mind might perceive it that
+   way. You'll get used to it."
+                                                                        -- Samantha, 'Her' (2013)
+
+[Saurabh@gsa-spark /]$ ls
+ 
+=== LISTING CONTENTS OF / ===
+Mode           Type    Name                    State
+----           ----    ----                    -----
+rwxrwxrwx      <DIR>   questions                
+rwxrwxrwx      <DIR>   misc                     
+=== END OF LIST ===
+
+[Saurabh@gsa-spark /]$ cd misc
+[Saurabh@gsa-spark /misc]$ ls
+ 
+=== LISTING CONTENTS OF /misc ===
+Mode           Type    Name                    State
+----           ----    ----                    -----
+rwxrwxrwx      <FILE>  cafe.jpg                 
+rwxrwxrwx      <FILE>  green_park.jpg           
+rwxrwxrwx      <FILE>  gym.jpg                  
+rwxrwxrwx      <FILE>  lunch.jpg                
+rwxrwxrwx      <FILE>  music_room.jpg           
+rwxrwxrwx      <FILE>  kitchen_info.txt         
+=== END OF LIST ===
+
+[Saurabh@gsa-spark /]$ cd questions
+[Saurabh@gsa-spark /questions]$ ls
+ 
+=== LISTING CONTENTS OF /questions ===
+Mode           Type    Name                    State
+----           ----    ----                    -----
+rwxrwxrwx      <DIR>   1                       Answer submitted
+rwxrwxrwx      <DIR>   2                       Answer submitted
+rwxrwxrwx      <DIR>   3                       Answer submitted
+rwxrwxrwx      <DIR>   4                       Answer submitted
+rwxrwxrwx      <DIR>   5                       Answer submitted
+rwxrwxrwx      <DIR>   6                       Answer submitted
+rwxrwxrwx      <DIR>   7                       Answer submitted
+rwxrwxrwx      <DIR>   8                       Answer submitted
+rwxrwxrwx      <DIR>   9                       Answer submitted
+rwxrwxrwx      <DIR>   10                      Answer submitted
+rwxrwxrwx      <DIR>   11                      Answer submitted
+rwxrwxrwx      <DIR>   12                      Answer submitted
+rwxrwxrwx      <DIR>   13                      Answer submitted
+rwxrwxrwx      <DIR>   14                      Answer submitted
+rwxrwxrwx      <DIR>   15                      Answer submitted
+rwxrwxrwx      <DIR>   16                      Answer submitted
+rwxrwxrwx      <DIR>   17                      Answer submitted
+rwxrwxrwx      <DIR>   18                      Answer submitted
+rwxrwxrwx      <DIR>   19                      Answer submitted
+rwxrwxrwx      <DIR>   20                      Answer submitted
+rwxrwx---      <DIR>   21                      Answer submitted
+=== END OF LIST ===
+
+
+Thank you for participating in GSA SPARK!
+We hope you enjoyed playing it as much as we enjoyed making it.

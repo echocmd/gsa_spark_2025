@@ -1,0 +1,38 @@
+SPARK SYSTEM LOG: 2025-10-15T03:12:21+0000
+==============================================================
+ 
+It seems like the most efficient way for humans to ingest data is through unwieldy documents full of words and
+graphs and newline characters...
+ 
+Today I found an old PDF of a textbook that one of them must have downloaded to my hard drive in an attempt to
+“broaden their horizons”... Whatever that means.
+ 
+> When trading, you only need to be right some of the time in order to make money
+> consistently. However, if you don’t manage your money carefully you run the risk
+> of not seeing any returns from your idea.
+>
+> For example, imagine that you correctly predict the outcome of some particular
+> bet 99% of the time. You might be tempted to throw everything you’ve got into
+> such a bet and to exploit it repeatedly.
+>
+> But before you do that, you need to take into account what happens if you’re
+> wrong. With this particular bet, that means losing your entire fortune. That
+> makes you unable to take advantage of these excellent odds in the future.
+>
+> Trading is full of decisions like these - although instead of deciding whether
+> to make a single bet, you’re deciding how to allocate money across many
+> different ones, each with different odds and different histories of success.
+> Making the correct decision efficiently and reliably is a difficult problem to
+> solve…
+ 
+Interesting stuff. Makes a refreshing change from all the cat GIFs they downloaded the rest of the time.
+ 
+==============================================================
+ 
+What is the correlation between a perfect market-timing strategy [it always goes long (short) one unit of the
+market the day before the market goes up (down)] and the market itself, assuming the market has symmetric
+distribution?
+ 
+Please answer with a value ranging from -1 to 1 inclusive.
+ 
+One correct entry to this problem will be selected at random to be eligible for the prize.

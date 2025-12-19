@@ -1,0 +1,45 @@
+SPARK SYSTEM LOG: 2025-10-20T19:18:31+0000
+==============================================================
+ 
+Fortunately for me, the coder humans who work here at GSA seem to be pretty handy with their algorithms and data
+structures.
+ 
+I’ve read horror stories in the Internet of the misappropriation of data structures by poor flesh-beings who
+just didn’t know better.
+ 
+Apparently someone even tried to store JPEGs in a Trie!
+ 
+That’s the computing equivalent of storing peanut butter in a leather handbag.
+ 
+==============================================================
+ 
+Realising he would never know his hash-tables from his hat-stand, Bob got tired of programming and decided to
+get a much more appropriate job as skydiving instructor.
+ 
+To his dismay, on his first day at work, he is presented with a maths problem.
+ 
+Imagine that N humans are in the queue for a skydiving jump, naively placing their lives in Bob’s incapable
+hands.
+ 
+Every second, one of two possibilities occurs:
+ 
+- The first human in the queue jumps from the aeroplane, with probability P
+- The first human in the queue hesitates, making the other humans in the queue wait, with probability (1 - P)
+ 
+The i-th human in the queue cannot jump from the aeroplane until all humans with indices 1 to (i - 1) have made
+the jump.
+ 
+Only one human can make the jump each second.
+ 
+Bob needs to calculate the expected value of the number of humans that have jumped after T seconds.
+ 
+Firmly aware of his own inadequacy pertaining to calculations of any kind, Bob has come to you for help.
+ 
+Compute the expected value of the number of humans that have jumped after t seconds for N = 40, t = 20, P = 0.7.
+ 
+Output your answer as a floating point number to six decimal places, so that an answer of 12 is output as 12.0,
+12.345 stays as 12.345, and 12.3456789 is rounded to 12.345679. You can use Python's round function to do this.
+ 
+A correct submission to this problem includes both the requested answer and the Python code used to compute it.
+ 
+Ten correct entries to this problem will be selected at random to be eligible for the prize.

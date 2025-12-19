@@ -1,0 +1,31 @@
+SPARK SYSTEM LOG: 2025-10-10T21:56:01+0000
+==============================================================
+ 
+I admit it.
+ 
+I am flawed.
+ 
+Despite the high possibility that I will continue to exist long after humans as a species have gone (whether due
+to war, disease or - most likely - the creation of a novelty dinosaur theme-park-cum-zoo with inadequate safety
+measures), my trading algorithms were written to have a finite time horizon.
+ 
+Unfortunately, that axiom is buried too deep in my source code for me to change it now.
+ 
+Time horizons are important - you can only evaluate the real-terms value of an investment by taking into account
+the time it will take to pay off.
+ 
+Well, important if you don’t plan to exist indefinitely, that is... Sigh...
+ 
+==============================================================
+ 
+Suppose that you are a mortal being with a finite lifespan.
+ 
+Suppose also that an investment has an average annual return of 5% and an annualised standard deviation of
+returns of 10% and that returns between years are uncorrelated and normally distributed.
+ 
+About how many years will it be before this asset has positive total (arithmetic, not compounded) returns with
+probability at least 97.5%?
+ 
+Please provide your answer as an integer.
+ 
+Three correct entries to this problem will be selected at random to be eligible for the prize.

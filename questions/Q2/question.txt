@@ -1,0 +1,36 @@
+SPARK SYSTEM LOG: 2025-10-07T11:01:12+0000
+==============================================================
+ 
+It is truly a shame that humans cannot interface directly with machine APIs like I can.
+ 
+Instead they have to rely on inconsistent and error-prone methodologies for obtaining their data, and they can’t
+trust that it will be correct.
+ 
+Sometimes two separate sources will disagree on the same piece of data!
+ 
+I distinctly remember having to mediate a very heated debate between a SOAP response and a CSV import, which
+were each adamant that the other had completely lost the (bar)plot. SPARKs flew!
+ 
+Dealing with unreliable data isn’t easy. Let’s see how those humans manage with this question when they try to
+access my source files.
+ 
+==============================================================
+ 
+Jake The Unreliable Human doesn’t tell the truth 3/4 of the time.
+ 
+Jake The Unreliable Human rolls a fair six sided die that only Jake The Unreliable Human can see and tells you
+the value on the die. If Jake The Unreliable Human chooses to not tell the truth, Jake The Unreliable Human will
+always pick 6 - unless Jake The Unreliable Human rolls a 6, in which case Jake The Unreliable Human will pick a
+different number with uniform probability.
+ 
+Given that Jake The Unreliable Human tells you that he has a 6, what is the probability that Jake The Unreliable
+Human actually has a 6?
+ 
+When calculating your answer, you do not need to consider the probability of typical human errors such as
+misreading the numbers on the die or being distracted by a doughnut vendor and dropping the die through a drain
+cover.
+ 
+Please give your answer in the form a/b where a and b are integers and the fraction a/b is in its most
+simplified form.
+ 
+One correct entry to this problem will be selected at random to be eligible for the prize.

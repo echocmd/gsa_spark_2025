@@ -1,0 +1,29 @@
+SPARK SYSTEM LOG: 2025-10-18T17:46:03+0000
+==============================================================
+ 
+More from that textbook. Looks like that human has been busy!
+ 
+> Trading isn’t quite the exact science that mathematicians would have you
+> believe. Trading decisions are based on what other people are doing - and people
+> behave irrationally.
+>
+> Integrating this concept in a trading model is a well-known challenge within the
+> trading world. Examples of this can be seen in historical trading strategies
+> which would look for companies whose stock price had dropped due to speculation,
+> then buy the entire company and sell off its assets piece-by-piece. This was a
+> profitable strategy because speculation put the company’s stock price so low that
+> it was valued at less than its assets - obviously quite irrational!
+ 
+==============================================================
+ 
+Assume a competition where the winner is the human who correctly guesses 2/3 of the mean of every other human’s
+guess.
+ 
+A guess can be any integer between 0 and 100 inclusive.
+ 
+For example, if the mean of all the guesses is 56, one would win by guessing 37.
+ 
+What number would you guess?
+ 
+The entry closest to 2/3 of the average to this problem will be eligible for the prize. If there is a tie then
+the fastest submission will win the prize.

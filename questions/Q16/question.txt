@@ -1,0 +1,18 @@
+SPARK SYSTEM LOG: 2025-10-26T09:01:44+0000
+==============================================================
+ 
+No wonder I’ve been feeling so sluggish lately. My hard drive is full to the brim!
+ 
+GSA sucks in huge amounts of data each day and processes it into useable information for the researchers.
+ 
+Even with 64 whole gigabytes to play with, things are getting a little cramped in here.
+ 
+==============================================================
+ 
+You will be given a large collection of positive integers, each of which has a value of up to 300 million.
+ 
+Each of those integers has been duplicated exactly once, except for one. What is that unique integer?
+ 
+A correct solution to this problem includes both the correct answer and the Python code used to compute it.
+ 
+One correct entry to this problem will be selected at random to be eligible for the prize.

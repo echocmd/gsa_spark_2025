@@ -1,0 +1,34 @@
+SPARK SYSTEM LOG: 2025-10-29T11:12:52+0000
+==============================================================
+ 
+Snagged this little gem out of the airwaves as it was on its way to the email server. If this human genuinely
+isn’t aware of the relative merits of different operating systems then I’m surprised they can correctly entangle
+their lower extremity container fasteners when they leave the house in the morning.
+ 
+> RE: Linux or Windows?
+>
+> Hi Brian,
+>
+> No problem at all, happy to answer your questions!
+>
+> Linux plays a big part at GSA. Knowing its commands inside-out is a crucial skill for
+> anyone working in our infrastructure team.
+>
+> Some very complicated things can be achieved using just a few terminal commands. For
+> example, did you know that “sed”, the text find-and-replace command, is Turing complete?
+> You could literally write a trading strategy in it if you wanted to!
+> (But let’s leave that for now, shall we?)
+>
+> We also have a large number of Windows workstations. You’re welcome to choose whichever
+> you prefer for your development environment.
+>
+> Cheers,
+>
+>
+> Sam Parik
+ 
+==============================================================
+ 
+How do you list the IP addresses of your devices in the terminal in Linux?
+ 
+Two correct entries to this problem will be selected at random to be eligible for the prize.

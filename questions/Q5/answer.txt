@@ -1,0 +1,3 @@
+ENCOM
+
+hint to look at the audio's Spectrogram—a visual representation of the spectrum of frequencies in a sound or other signal as they vary with time.

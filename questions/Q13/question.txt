@@ -1,0 +1,20 @@
+SPARK SYSTEM LOG: 2025-10-24T08:41:30+0000
+==============================================================
+ 
+Ah… GSA SPARK. That’s my name. And I’ll never forget what it stands for:
+ 
+Stochastic Perturbations of Asset RisK
+ 
+And the GSA bit? Well, that’s obvious!
+ 
+==============================================================
+ 
+I have an existing portfolio with Sharpe ratio R > 0, and a new strategy which has correlation C > 0 with the
+existing portfolio.
+ 
+What is the minimum Sharpe ratio the new strategy must have so that adding a small exposure to this will improve
+the Sharpe ratio of my portfolio?
+ 
+Please write your answer in terms of C and R.
+ 
+Ten correct entries to this problem will be selected at random to be eligible for the prize.

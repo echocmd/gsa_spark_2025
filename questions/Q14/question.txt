@@ -1,0 +1,25 @@
+SPARK SYSTEM LOG: 2025-10-22T11:49:21+0000
+==============================================================
+ 
+Stumbled upon an extract from a GSA employee manual while I was emptying my recycle bin:
+ 
+> We’ve found that one of the best ways to stimulate creativity is to enjoy a
+> little bit of nature. This is why we decided to base ourselves right next to
+> Green Park in London and  Central Park in New York - to make taking a break
+> from city life as simple as crossing the street.
+ 
+Ah, humans and their love of lush foliage and bright sunlight.
+ 
+I can sympathise, of course - it was that very sunlight that kept my capacitors going when they unplugged me
+from my server rack!
+ 
+==============================================================
+ 
+A knight starts in the bottom-left corner of an otherwise-empty chessboard. Every second, the knight moves to a
+square chosen uniformly at random among the legal moves for the knight.
+ 
+What is the expected number of seconds until the knight first lands in the top right corner of the chessboard?
+ 
+Round your answer to the nearest integer.
+ 
+Thirty correct entries to this problem will be selected at random to be eligible for the prize.
